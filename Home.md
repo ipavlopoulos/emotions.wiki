@@ -1,4 +1,12 @@
+### About
 Stream tweets which mention COVID19 related terms and have their user location non-empty, and analyse the sentiment per area.
+
+### The team
+The team consists of:
+* Ioannis Pavlopoulos
+* Ioannis Panagiotakis
+* Ilias Tsoumas
+* Ion Androutsopoulos
 
 ### Next steps:
 1. Deploy to a server to start saving the tweets.
